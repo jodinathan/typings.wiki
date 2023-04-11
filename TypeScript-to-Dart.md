@@ -89,12 +89,36 @@ final div = js.document.createElement.$1(js.HTMLElementTagNameMap.div);
 
 The second version in Dart has no difference from the TS one.
 
+## Predicates (type guards)
+
+A type guard in TypeScript returns a `bool` and promotes the argument to that type.  
+
+```ts
+function isFoo(arg): arg is Foo;
+```
+
+When transpiled to Dart, the function returns the nullable type instead:
+
+```dart
+Foo? isFoo(arg);
+
+void main(arg) {
+  final foo = isFoo(arg); // foo is of type Foo?
+
+  if (foo != null) {
+    // now foo is of type Foo
+  }
+}
+```
+
 ## Directly to Dart
 
-There are types that can be directly transpiled to Dart:
+There are complex types that can be directly transpiled to Dart:
  - Classes/interfaces
  - Typedefs
  - Enums
  - Tuples
  - Functions
+
+There are primitive types, like `bool`, that are the same in Dart, you can check the current mappings [here](https://github.com/jodinathan/typings/blob/main/ts2dart/lib/src/ast/types/static.dart).
 
