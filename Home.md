@@ -1,4 +1,4 @@
-### Disclaimer: This package is in Beta and should work only with Dart 3 onwards.  
+**Disclaimer: This package is in Beta and should work only with Dart 3 onwards.**  
 
 ### You can help in many ways:
  - Directly add packages and submit PR. Refer to the add package section in this wiki.
