@@ -1,4 +1,4 @@
-## This is a work in progress
+**This is a work in progress**
 
 The `ts_ast` app just reads a `.d.ts` file and, without too much filtering or business logic at all, dump the analyzed info into a JSON file.  
 The `ts2dart` reads this JSON file and generates an object from a class for each TS declared type in the file, even if the type can not be directly transpiled to Dart.  
