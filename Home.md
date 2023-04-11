@@ -1,6 +1,6 @@
 **Disclaimer: This package is in Beta and should work only with Dart 3 onwards.**  
 
-### You can help in many ways:
+### You can help in many ways
  - Directly add packages and submit PR. Refer to the add package section in this wiki.
  - Help deciding on how to transpile better Dart code. More info below.
  - Fix transpiler issues by submitting PRs
